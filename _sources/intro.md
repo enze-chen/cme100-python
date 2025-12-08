@@ -1,3 +1,4 @@
+
 # CME 100 Python Workbook 
 
 ````{margin}
@@ -20,6 +21,12 @@ We hope you will find these exercises useful for your studies!
 These pages only have Python, corresponding to the exercises in the original MATLAB Workbook.
 If you're looking for the MATLAB exercises, see the document provided in class.
 ```
+
+```{admonition} Before you begin...
+:class: tip
+👉🏼 Please watch this 5-min video tutorial: https://youtu.be/XkO5ojIqOIg 👈🏼
+```
+
 
 
 ## Other FAQs
